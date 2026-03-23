@@ -1,0 +1,24 @@
+{
+  "CurrentTheme": "C:\\Users\\armel.meledje\\OneDrive\\Documents\\PowerShell\\poshux\\themes\\1_shell.omp.json",
+  "EnabledScripts": [
+    "init",
+    "navigation",
+    "git",
+    "laravel",
+    "composer",
+    "npm",
+    "react-native",
+    "network",
+    "utils",
+    "helper",
+    "core",
+    "fuzzy",
+    "theme",
+    "stacks",
+    "builder",
+    "sync",
+    "dashboard",
+    "linux",
+    "config"
+  ]
+}

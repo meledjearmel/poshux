@@ -1,0 +1,29 @@
+# IDE and Editor files
+.idea/
+.vscode/
+.cursor/
+*.swp
+*.swo
+*~
+
+# OS-specific files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# PowerShell files
+*.ps1~
+*.psm1~
+*.psd1~
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# User-specific configuration (if any personal configs are added later)
+# Keep config/ directory but ignore potential user overrides
+# config/user.json
